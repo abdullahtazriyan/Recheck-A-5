@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Bangladesh FaQ</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .faq {
+            max-width: 600px;
+            margin: auto;
+            margin-top: 25px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        details {
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex">
+        <button id="home-btn" class="btn-primary">Home</button>
+        <div class="flex logo" style="align-items: center;">
+            <img style="width: 48px; height: 48px; margin-right: 8px;" src="assets/logo.png" alt="">
+            <h1 class="title">Donate Bangladesh</h1>
+        </div>
+        <div style="align-items: center;" class="flex">
+            <img style="width: 28px; height: 28px; margin-right: 4px;" src="assets/coin.png" alt="">
+            <p><span id="current-balance" style="margin-right: 4px;">5500</span>BDT</p>
+        </div>
+    </div>
+    <section>
+        <div class="faq">
+            <h2>Frequently Asked Questions</h2>
+        
+            <details>
+                <summary>What is HTML</summary>
+                <p>HTML stands for "Hypertext Markup Language". It's a markup language that defines the structure and content of web pages. HTML uses tags to annotate text, images, and other content so that it can be displayed in a web browser.</p>
+            </details>
+        
+            <details>
+                <summary>What is HTML used for</summary>
+                <p>HTML (HyperText Markup Language) is the code that is used to structure a web page and its content. For example, content could be structured within a set of paragraphs, a list of bulleted points, or using images and data tables.Dec</p>
+            </details>
+        
+            <details>
+                <summary>what is JavaScript</summary>
+                <p>JavaScript is a programming language that makes web pages more interactive. It's used to add features like animations, maps, and dynamic content updates.</p>
+            </details>
+            <details>
+                <summary>⚡ JavaScript DOM</summary>
+                <p>DOM stands for Document Object Model, which is a programming interface that allows programs to interact with web documents. It's used to represent the structure of a document, like an HTML web page, as a logical tree. </p>
+            </details>
+        
+        </div>
+    </section>
+    <script src="js/main.js"></script>
+    <script src="js/utility.js"></script>
+    <script src="js/toggle.js"></script>
+    <script>
+        document.getElementById("home-btn")
+            .addEventListener('click', function(){
+            window.location.href = 'index.html'
+    })
+    </script>
+</body>
+</html>

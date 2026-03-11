@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Bangladesh</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="lexend">
+    <header>
+        <section class="sticky">
+            <div class="flex">
+                <button id="blog-btn" class="btn-primary">Blog</button>
+                <div class="flex logo" style="align-items: center;">
+                    <img style="width: 48px; height: 48px; margin-right: 8px;" src="assets/logo.png" alt="">
+                    <h1 class="title">Donate Bangladesh</h1>
+                </div>
+                <div style="align-items: center;" class="flex">
+                    <img style="width: 28px; height: 28px; margin-right: 4px;" src="assets/coin.png" alt="">
+                    <p><span id="current-balance" style="margin-right: 4px;">5500</span>BDT</p>
+                </div>
+            </div>
+            <div class="flex" style="margin-top: 50px; justify-content: center; gap: 8px;" >
+                <button onclick="ShowAndHide('donation-div')" id="show-btn-donation" class="btn-primary-1 btn-bg">Donation</button>
+                <button onclick="ShowAndHide('history-div')" id="show-btn-history" class="btn-primary-1 bg-none">History</button>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section id="donation-div" class="Donation-div">
+            <div class="flex-1">
+                <img class="img-1" src="assets/noakhali.png" alt="">
+                <div>
+                    <div style="align-items: center;" class="flex-2">
+                        <img style="width: 28px; height: 28px; margin-right: 4px;" src="assets/coin.png" alt="">
+                        <p id="current-bdt-i" style="margin-right: 4px;">0</p>
+                        <p>BDT</p>
+                    </div>
+                    <h1 id="title-1" class="title">Donate for Flood at Noakhali, Bangladesh</h1>
+                    <p> The recent floods in Noakhali have caused significant damage to homes  infrastructure. Your donation will help provide essential supplies and  to those affected by this disaster. Every contribution, big or small, makes  difference. Please join us in supporting the relief efforts and making a positive impact on the lives of those in need.</p>
+                    <input type="text" class="input" name="" id="amount-i" placeholder="Write Donation Amount">
+                    <button id="donate-btn-I" class="btn-primary" style="width: 100%;">Donate Now</button>
+                </div>
+            </div>
+            <div style="margin-top: 40px;" class="flex-1">
+                <img class="img-1" src="assets/feni.png" alt="">
+                <div>
+                    <div style="align-items: center;" class="flex-2">
+                        <img style="width: 28px; height: 28px; margin-right: 4px;" src="assets/coin.png" alt="">
+                        <p><span id="current-bdt-ii" style="margin-right: 4px;">540</span>BDT</p>
+                    </div>
+                    <h1 id="title-2" class="title">Donate for Flood Relief in Feni,Bangladesh</h1>
+                    <p> The recent floods in Noakhali have caused significant damage to homes  infrastructure. Your donation will help provide essential supplies and  to those affected by this disaster. Every contribution, big or small, makes  difference. Please join us in supporting the relief efforts and making a positive impact on the lives of those in need.</p>
+                    <input type="text" class="input" name="" id="amount-ii" placeholder="Write Donation Amount">
+                    <button id="donate-btn-II" class="btn-primary" style="width: 100%;">Donate Now</button>
+                </div>
+            </div>
+            <div style="margin-top: 40px;" class="flex-1">
+                <img class="img-1" src="assets/quota-protest.png" alt="">
+                <div>
+                    <div style="align-items: center;" class="flex-2">
+                        <img style="width: 28px; height: 28px; margin-right: 4px;" src="assets/coin.png" alt="">
+                        <p><span id="current-bdt-iii" style="margin-right: 4px;">1700</span>BDT</p>
+                    </div>
+                    <h1 id="title-3" class="title">Aid for Injured in the Quota Movement</h1>
+                    <p> The recent floods in Noakhali have caused significant damage to homes  infrastructure. Your donation will help provide essential supplies and  to those affected by this disaster. Every contribution, big or small, makes  difference. Please join us in supporting the relief efforts and making a positive impact on the lives of those in need.</p>
+                    <input type="text" class="input" name="" id="amount-iii" placeholder="Write Donation Amount">
+                    <button id="donate-btn-III" class="btn-primary" style="width: 100%;">Donate Now</button>
+                </div>
+            </div>
+        </section>
+        <section id="history-div" class="hidden Donation-div">
+            <h1>Your Donation history is here</h1>
+            <div id="history-container">
+                
+            </div>
+        </section>
+    </main>
+    <div class="custom-alert" id="customAlert">
+        <div class="alert-box">
+            <h1 class="Congrates">Congrates</h1>
+            <img src="assets/coin.png" alt="">
+            <p>You have donated for humankind</p>
+            <h1>Successfully</h1>
+            <button class="close-btn" onclick="closeCustomAlert()">Close Confirmation</button>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/toggle.js"></script>
+    <script src="js/utility.js"></script>
+</body>
+</html>
